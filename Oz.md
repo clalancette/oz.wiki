@@ -1,1 +1,0 @@
-Oz is a tool for automatically installing guest OSs with only minimal up-front input from the user.
