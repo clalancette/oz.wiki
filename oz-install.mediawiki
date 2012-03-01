@@ -9,3 +9,14 @@ Use the user-provided auto installation file '''auto'''. By default, Oz will use
 user can provide an alternate auto-installation file to do the install. The caveat is that user-provided
 auto-installation files are more likely to cause installation errors, so this option should be used with
 caution.
+
+'''-c &lt;config&gt;'''
+Get the configuration from config file '''config''', instead of the default /etc/oz/oz.cfg. If neither one exists, Oz will use sensible defaults. The config file is in standard ini format; for an explanation of the sections and keys, see the CONFIGURATION FILE section.
+
+'''-d &lt;loglevel&gt;'''
+Turn on debugging output to level '''loglevel'''. The log levels are:
+# 0 - errors only (this is the default)
+# 1 - errors and warnings
+# 2 - errors, warnings, and information
+# 3 - all messages
+# 4 - all messages, prepended with the level and classname
