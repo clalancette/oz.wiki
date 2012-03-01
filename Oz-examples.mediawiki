@@ -26,7 +26,7 @@ operating systems can be obtained by running:
 <pre>
 # oz-install -h
 </pre>
-/template/os/install tells Oz where to get the installation media from.  In this example, we set type to 'iso' which means that we need an <iso> element in the XML pointing to the ISO install media  (install  methods other than ISO are supported, and described in other examples).
+/template/os/install tells Oz where to get the installation media from.  In this example, we set type to 'iso' which means that we need an iso element in the XML pointing to the ISO install media  (install  methods other than ISO are supported, and described in other examples).
 
 /template/description is an optional, human-readable description of the template.  This can be anything the user wants, and is ignored by Oz.
 
