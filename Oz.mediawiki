@@ -7,8 +7,9 @@ For each type of guest operating system, Oz supports up to three operations: ope
 ! Install
 ! Customize
 ! ICICLE
-|- foo
-|- yes
-|- yes
-|- yes
+|-
+| foo
+| yes
+| yes
+| yes
 |}
