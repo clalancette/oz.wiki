@@ -15,8 +15,8 @@ Get the configuration from config file '''config''', instead of the default /etc
 
 '''-d &lt;loglevel&gt;'''
 Turn on debugging output to level '''loglevel'''. The log levels are:
-# 0 - errors only (this is the default)
-# 1 - errors and warnings
-# 2 - errors, warnings, and information
-# 3 - all messages
-# 4 - all messages, prepended with the level and classname
+* 0 - errors only (this is the default)
+* 1 - errors and warnings
+* 2 - errors, warnings, and information
+* 3 - all messages
+* 4 - all messages, prepended with the level and classname
