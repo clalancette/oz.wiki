@@ -8,18 +8,23 @@ For each type of guest operating system, Oz supports up to three operations: ope
 ! Customize
 ! ICICLE
 |-
-| RHEL 5.x, CentOS 5.x, ScientificLinux 5.x, OEL 5.x
-| yes
-| yes
-| yes
+|RHEL 5.x, CentOS 5.x, ScientificLinux 5.x, OEL 5.x
+|yes
+|yes
+|yes
 |-
-| Fedora 7 - 16
-| yes
-| yes
-| yes
+|Fedora 7 - 16
+|yes
+|yes
+|yes
 |-
-| OpenSUSE 11.x
-| yes
-| yes
-| yes
+|OpenSUSE 11.x
+|yes
+|yes
+|yes
+|-
+|RHEL 6.x
+|yes
+|yes
+|yes
 |}
