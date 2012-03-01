@@ -20,3 +20,6 @@ The data_dir under the paths section describes where the work area that Oz uses 
 The uri under the libvirt section describes what libvirt URI Oz should use when manipulating the guests.  By default, the qemu libvirt driver (which also supports KVM guests) is used.  Note that this has not been tested on hypervisors other than qemu/kvm, so your mileage may vary if you change this.
 
 The type under the libvirt section describes what type of guest Oz should use when creating libvirt guests.  By default, the "kvm" type of guests is used.  Note that this is intimately tied to the URI that is specified in the uri section, so changing this to a value that a particular libvirt driver doesn't understand will lead to failure.
+
+==== Debugging information ====
+When trying to track down a problem with Oz, it is most helpful to have verbose debugging information.  All of the Oz tools ([[oz-install]], [[oz-customize]], and [[oz-generate-icicle]]) support the -d parameter that manipulates the debugging level.  When submitting a bug report, please make sure to turn the -d level to 3 or greater to generate lots of debugging information.
