@@ -3,4 +3,5 @@ There are a few ways to get Oz.
 # '''Source Code Repository'''
 ; git://github.com/clalancette/oz.git
 # '''Tarballs'''
+; [http://repos.fedorapeople.org/repos/aeolus/oz/0.8.0/tarball/oz-0.8.0.tar.gz Release 0.8.0]
 # '''RPMs'''
