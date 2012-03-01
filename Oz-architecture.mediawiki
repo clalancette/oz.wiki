@@ -29,3 +29,14 @@ The steps that Oz goes through to do customization on an operating system are ro
 # Run remote commands (ssh, etc) to install packages and files.
 # Shut down the operating system.
 # Undo the changes done in step 1.
+
+Again, these are only rough steps because each operating system is slightly different.
+
+==== Generate metadata (ICICLE) about operating systems ====
+The third operation that Oz can do is to generate meta-data (including package manifests) about an operating system.  This meta-data is represented in a piece of XML called an ICICLE.  Meta-data generation is always done as a separate step from installation for the same reasons that customization is separate, but may be combined together with the customization step as an optimization.  The steps that Oz goes through to generate an ICICLE are roughly:
+# Modify the operating system disk image to allow remote access.
+# Start up the operating system in a tightly controlled KVM guest.
+# Run remote commands (ssh, etc) to discover the installed packages.
+# Shut down the operating system.
+# Undo the changes done in step 1.
+# Output an ICICLE document that lists the packages.
