@@ -27,4 +27,29 @@ For each type of guest operating system, Oz supports up to three operations: ope
 |yes
 |yes
 |yes
+|-
+|CentOS 3.x, RHEL 3.x
+|yes
+|no
+|no
+|-
+|CentOS 4.x, RHEL 4.x
+|yes
+|no
+|no
+|-
+|Debian 5, 6
+|yes
+|no
+|no
+|-
+|Fedora Core 1 - 6
+|yes
+|no
+|no
+|-
+|Red Hat Linux 7 - 9
+|yes
+|no
+|no
 |}
