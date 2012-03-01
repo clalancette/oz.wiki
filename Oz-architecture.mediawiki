@@ -1,4 +1,4 @@
-Oz was created to facilitate the automatic installation of guest operating systems.  One of the key features of the design is that it '''always''' uses the native operating system tools to do installs.  This ensures that after installation, the disk image that Oz leaves behind is exactly the same as if the installation CD had been used on a bare-metal machine.
+Oz was created to facilitate the automatic installation of operating systems.  One of the key features of the design is that it '''always''' uses the native operating system tools to do installs.  This ensures that after installation, the disk image that Oz leaves behind is exactly the same as if the installation CD had been used on a bare-metal machine.
 
 Oz has the ability to do 3 major things:
 # Install operating systems.
@@ -9,3 +9,23 @@ Each of the three operations can be done together, individually, or not at all.
 
 ==== Install operating systems ====
 The first operation that Oz can do is to install operating systems.  By default, Oz has enough built-in knowledge to install minimal operating systems with little input.  Oz just needs to be told which operating system to install, and where the installation media is, and it can do the rest.  The steps that Oz goes through to do an operating system install are roughly:
+# Download the installation media.
+# Generate an automated installation file (e.g. kickstart, winnt.sif, etc).
+# Generate a modified installation media that includes the installation file.
+# Run the native installer in a KVM (or Qemu) guest.
+# At the end of installation, shutdown the guest.
+
+Note that these are only rough steps because differences between operating systems necessitate slightly different steps for each of them.  Still, the above gives a good approximation of how installation for most operating systems is done.
+
+==== Customize operating systems ====
+The second operation that Oz can do is to customize operating systems.  In this case "customize" means to install additional packages and files into the operating system.  This is '''always''' done as a separate step from installation for a few reasons:
+# It reduces the chances of failure during the initial operating system install.
+# It uses the native tools (yum, apt-get, etc) to do installation.
+# It allows customization of operating systems that were not initially installed via Oz.
+
+The steps that Oz goes through to do customization on an operating system are roughly:
+# Modify the operating system disk image to allow remote access.
+# Start up the operating system in a tightly controlled KVM guest.
+# Run remote commands (ssh, etc) to install packages and files.
+# Shut down the operating system.
+# Undo the changes done in step 1.
