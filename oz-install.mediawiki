@@ -1,3 +1,9 @@
+==== NAME ====
+oz-install - tool to automatically install operating systems into files
+
+==== SYNOPSIS ====
+oz-install [OPTIONS] &lt;tdl-file&gt;
+
 ==== DESCRIPTION ====
 This is a tool to automatically install operating system into files that represent disk images. The input is an XML file representing the operating system and packages to be installed. By default (and by design), the first stage of the install only installs a JEOS (Just Enough Operating System); customization, including the installation of additional packages can also be done, but requires additional flags.
 
@@ -75,3 +81,9 @@ The '''libvirt''' section allows some manipulation of how Oz uses libvirt. The '
 The '''cache''' section allows some manipulation of how Oz caches data. The caching of data in Oz is a tradeoff between installation time and storage space. The '''original_media''' key tells Oz to cache the original installation media so that it does not have to download it the next time an install for the same operating system is requested. The '''modified_media''' key tells Oz to cache the oz-modified installation media so that it does not have to download and modify it the next time an install for the same operating system is requested. The '''jeos''' key tells Oz to cache the installed operating system after installation. This can significantly speed up subsequent installation of the same operating system, with the
 additional downside of the operating system getting out-of-date with respect to security updates. Use with
 care.
+
+==== SEE ALSO ====
+[[oz-generate-icicle]], [[oz-customize]], [[oz-cleanup-cache]]
+
+==== AUTHOR ====
+Chris Lalancette &lt;clalancette@gmail.com&gt;
