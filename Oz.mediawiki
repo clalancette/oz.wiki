@@ -52,4 +52,29 @@ For each type of guest operating system, Oz supports up to three operations: ope
 |yes
 |no
 |no
+|-
+|RHEL 2.1 U1 - U6
+|yes
+|no
+|no
+|-
+|Ubuntu 6.06 - 11.10
+|yes
+|no
+|no
+|-
+|Mandrake 9.1, 9.2, 10.0, 10.1, 10.2
+|yes
+|no
+|no
+|-
+|Mandriva 2006.0, 2007.0, 2008.0
+|yes
+|no
+|no
+|-
+|Windows 2000, XP, 2003, 7, 2008
+|yes
+|no
+|no
 |}
