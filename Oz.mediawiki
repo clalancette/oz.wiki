@@ -12,4 +12,14 @@ For each type of guest operating system, Oz supports up to three operations: ope
 | yes
 | yes
 | yes
+|-
+| Fedora 7 - 16
+| yes
+| yes
+| yes
+|-
+| OpenSUSE 11.x
+| yes
+| yes
+| yes
 |}
