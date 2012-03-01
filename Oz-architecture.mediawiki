@@ -7,3 +7,5 @@ Oz has the ability to do 3 major things:
 
 Each of the three operations can be done together, individually, or not at all.
 
+==== Install operating systems ====
+The first operation that Oz can do is to install operating systems.  By default, Oz has enough built-in knowledge to install minimal operating systems with little input.  Oz just needs to be told which operating system to install, and where the installation media is, and it can do the rest.  The steps that Oz goes through to do an operating system install are roughly:
