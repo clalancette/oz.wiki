@@ -5,16 +5,16 @@ Assume  we  want to install a minimal Fedora 13 x86_64 operating system from  a 
 
 To  do  this install we first build a TDL XML file, then feed it to oz-install.  The TDL file would look like:
 <pre>
-        <template>
-          <name>fedora13_x86_64</name>
-            <os>
-              <name>Fedora</name>
-              <version>13</version>
-              <arch>x86_64</arch>
-              <install type='iso'>
-                <iso>http://example.org/fedora-13-x86_64.iso</iso>
-              </install>
-            </os>
-          <description>My Fedora 13 x86_64 template</description>
-        </template>
+<template>
+  <name>fedora13_x86_64</name>
+  <os>
+    <name>Fedora</name>
+    <version>13</version>
+    <arch>x86_64</arch>
+    <install type='iso'>
+      <iso>http://example.org/fedora-13-x86_64.iso</iso>
+    </install>
+  </os>
+  <description>My Fedora 13 x86_64 template</description>
+</template>
 </pre>
