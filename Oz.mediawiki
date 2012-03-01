@@ -80,3 +80,13 @@ For each type of guest operating system, Oz supports up to three operations: ope
 |}
 
 NOTE: Support for new operating systems and revisions is manually added, so when new versions come out Oz needs to be updated to be able to install the new version.  If the new minor version is sufficiently similar to the last one, then telling Oz to use the old one with a new CD may work, but this is not guaranteed.
+
+Additional information:
+[[oz-download]]
+[[oz-examples]]
+[[oz-architecture]]
+[[oz-advanced]]
+[[oz-install]]
+[[oz-customize]]
+[[oz-generate-icicle]]
+[[oz-cleanup-cache]]
