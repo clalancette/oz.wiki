@@ -1,6 +1,6 @@
 There are a few ways to get Oz.
 
 # '''Source Code Repository'''
-* git://github.com/clalancette/oz.git
+**git://github.com/clalancette/oz.git
 # '''Tarballs'''
 # '''RPMs'''
