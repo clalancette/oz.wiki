@@ -83,10 +83,17 @@ NOTE: Support for new operating systems and revisions is manually added, so when
 
 Additional information:
 [[oz-download]]
+
 [[oz-examples]]
+
 [[oz-architecture]]
+
 [[oz-advanced]]
+
 [[oz-install]]
+
 [[oz-customize]]
+
 [[oz-generate-icicle]]
+
 [[oz-cleanup-cache]]
