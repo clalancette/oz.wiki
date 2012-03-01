@@ -30,9 +30,9 @@ operating systems can be obtained by running:
 
 /template/description is an optional, human-readable description of the template.  This can be anything the user wants, and is ignored by Oz.
 
-That's all of the input that Oz needs.  To actually  do  the  installation,  save  the  above  to a file (say fedora13.tdl), and then run oz-install:
+That's all of the input that Oz needs.  To actually  do  the  installation,  save  the  above to a file (say fedora13.tdl), and then run oz-install:
 <pre>
- # oz-install /path/to/fedora13.tdl
+# oz_install /path/to/fedora13.tdl
 </pre>
 (for the time being, all of the oz commands need to  be  run  as  root, although we are working on making it work for normal users)
 
