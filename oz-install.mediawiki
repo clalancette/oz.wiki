@@ -4,7 +4,7 @@ This is a tool to automatically install operating system into files that represe
 Note that oz-install does the actual installation using a combination of KVM and libvirt, so both of these must be available (and working) for oz-install to have a chance to succeed.
 
 ==== OPTIONS ====
-'''-a <auto>'''
+'''-a &lt;auto&gt;'''
 Use the user-provided auto installation file '''auto'''. By default, Oz will use a hard-coded auto-installation file (kickstart, preseed, sif, etc) to do a basic OS installation. Using this option, the
 user can provide an alternate auto-installation file to do the install. The caveat is that user-provided
 auto-installation files are more likely to cause installation errors, so this option should be used with
