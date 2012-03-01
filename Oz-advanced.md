@@ -23,3 +23,11 @@ The type under the libvirt section describes what type of guest Oz should use wh
 
 ==== Debugging information ====
 When trying to track down a problem with Oz, it is most helpful to have verbose debugging information.  All of the Oz tools ([[oz-install]], [[oz-customize]], and [[oz-generate-icicle]]) support the -d parameter that manipulates the debugging level.  When submitting a bug report, please make sure to turn the -d level to 3 or greater to generate lots of debugging information.
+
+==== Custom automated installation files ====
+This is a powerful feature of Oz, but with great power comes great responsibility.  By default Oz generates a minimal operating system automated installation file, just enough to get the OS up and running.  As described in the [[oz-architecture]] document, this is done to reduce the possibility of errors during the initial installation phase.  However, for users who really know what they are doing and what they want, [[oz-install]] supports the -a parameter, which allows the user to specify a custom automated installation file.  In order for this to succeed, the user-specified automated installation file must do the following:
+# Run all installation steps without prompting
+# Additional steps or packages must not fail
+# Automatically shut down the installer (operating system) at the end of installation
+
+If the above rules are adhered to, then the user-specified automated installation file gives the user a lot more power to customize their operating system.
