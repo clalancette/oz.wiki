@@ -13,7 +13,7 @@ For each type of guest operating system, Oz supports up to three operations: ope
 |yes
 |yes
 |-
-|Fedora 7 - 16
+|Fedora 7 - 17
 |yes
 |yes
 |yes
@@ -28,12 +28,12 @@ For each type of guest operating system, Oz supports up to three operations: ope
 |yes
 |yes
 |-
-|CentOS 3.x, RHEL 3.x
+|CentOS/RHEL 3.x
 |yes
 |no
 |no
 |-
-|CentOS 4.x, RHEL 4.x
+|CentOS/RHEL 4.x
 |yes
 |no
 |no
@@ -58,12 +58,12 @@ For each type of guest operating system, Oz supports up to three operations: ope
 |no
 |no
 |-
-|Ubuntu 6.06 - 11.10
+|Ubuntu 6.06 - 12.04
 |yes
-|no
-|no
+|yes
+|yes
 |-
-|Mandrake 9.1, 9.2, 10.0, 10.1, 10.2
+|Mandrake 8.2, 9.1, 9.2, 10.0, 10.1, 10.2
 |yes
 |no
 |no
