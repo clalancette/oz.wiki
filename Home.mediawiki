@@ -87,11 +87,11 @@ Additional information:
 
 [[Oz Download]]
 
-[[oz-architecture]]
+[[Oz Architecture]]
 
-[[oz-advanced]]
+[[Oz Advanced]]
 
-[[oz-examples]]
+[[Oz Examples]]
 
 [[oz-install]]
 
