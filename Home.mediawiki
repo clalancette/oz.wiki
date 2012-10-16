@@ -85,7 +85,7 @@ Additional information:
 
 [[Running Oz as non root]]
 
-[[oz-download Oz Download]]
+[[Oz Download]]
 
 [[oz-architecture]]
 
