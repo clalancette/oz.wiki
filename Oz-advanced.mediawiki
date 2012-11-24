@@ -30,4 +30,5 @@ This is a powerful feature of Oz, but with great power comes great responsibilit
 # Additional steps or packages must not fail
 # Automatically shut down the installer (operating system) at the end of installation
 
+
 If the above rules are adhered to, then the user-specified automated installation file gives the user a lot more power to customize their operating system.
