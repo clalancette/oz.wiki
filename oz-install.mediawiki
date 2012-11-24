@@ -67,6 +67,8 @@ screenshot_dir = .
 uri = qemu:///system
 type = kvm
 bridge_name = virbr0
+cpus = 1
+memory = 1024
 
 [cache]
 original_media = yes
@@ -76,7 +78,7 @@ jeos = no
 
 The '''paths''' section defines the paths that Oz will use for storing data. The '''output_dir''' key describes where to store the images after they are built, and the '''data_dir''' key describes where to cache install media and use temporary storage. Both locations must have a decent amount of free disk space in order for Oz to work properly.  The '''screenshot_dir''' key describes where to store screenshots of failed installs.
 
-The '''libvirt''' section allows some manipulation of how Oz uses libvirt. The '''uri''' key describes the libvirt URI to use to do the guest installation. The '''type''' key defines what type of virtualization to use. The '''bridge_name''' key defines which bridge Oz should place the guests that it launches on.
+The '''libvirt''' section allows some manipulation of how Oz uses libvirt. The '''uri''' key describes the libvirt URI to use to do the guest installation. The '''type''' key defines what type of virtualization to use. The '''bridge_name''' key defines which bridge Oz should place the guests that it launches on.  The '''cpus''' key defines how many CPUs should be used inside the virtual machine.  The '''memory''' key defines how much memory should be used inside the virtual machine.
 
 The '''cache''' section allows some manipulation of how Oz caches data. The caching of data in Oz is a tradeoff between installation time and storage space. The '''original_media''' key tells Oz to cache the original installation media so that it does not have to download it the next time an install for the same operating system is requested. The '''modified_media''' key tells Oz to cache the oz-modified installation media so that it does not have to download and modify it the next time an install for the same operating system is requested. The '''jeos''' key tells Oz to cache the installed operating system after installation. This can significantly speed up subsequent installation of the same operating system, with the
 additional downside of the operating system getting out-of-date with respect to security updates. Use with
