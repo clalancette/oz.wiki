@@ -4,7 +4,7 @@ oz-examples - example TDL files for Oz
 ==== DESCRIPTION ====
 The [[oz-install]], [[oz-customize]], and [[oz-generate-icicle]] man pages explain the command-line usage of the Oz commands.  One of the required input parameters to all of the above commands is a TDL (Template Description Language) file, which describes the OS the user wants to install, where to get the media from, and any additional packages or actions the user wants to take on the operating system.  This page describes a number of TDL examples and what happens when they are used.  Since the TDL is XML, standard XPath notation is used to describe various elements of the XML.
 
-==== EXAMPLE 1 - Minimal guest ====
+==== EXAMPLE 1 - Minimal guest - Fedora ====
 Assume  we  want to install a minimal Fedora 13 x86_64 operating system from  a Fedora 13 DVD ISO located at http://example.org/fedora-13-x86_64.iso
 
 To  do  this install we first build a TDL XML file, then feed it to oz-install.  The TDL file would look like:
@@ -42,7 +42,33 @@ That's all of the input that Oz needs.  To actually  do  the  installation,  sav
 
 Running  this command will download and prepare the installation media, then run an automated install in a KVM  guest.   Assuming  the  install succeeds,  the  minimal operating system will be installed on a file in /var/lib/libvirt/images/fedora13_x86_64.dsk (by default, the output location can be overridden in the configuration file).
 
-==== EXAMPLE 2 - Guest with additional packages ====
+==== EXAMPLE 2 - Minimal guest - CentOS ====
+Assume  we  want to install a minimal CentOS 6.3 x86_64 operating system from a CentOS 6.3 CD/DVD ISO located at ftp://mirror.anl.gov/pub/centos/6.3/isos/x86_64/CentOS-6.3-x86_64-minimal.iso
+
+To  do  this install we first build a TDL XML file, then feed it to oz-install. The TDL file would look like:
+<pre>
+<template>
+  <name>centos63_x86_64</name>
+  <os>
+    <name>CentOS-6</name>
+    <version>3</version>
+    <arch>x86_64</arch>
+    <install type='iso'>
+      <iso>ftp://mirror.anl.gov/pub/centos/6.3/isos/x86_64/CentOS-6.3-x86_64-minimal.iso</iso>
+    </install>
+  </os>
+  <description>My CentOS 6.3 x86_64 template</description>
+</template>
+</pre>
+
+To actually  do  the  installation,  save  the  above to a file (say centos63.tdl), and then run oz-install:
+<pre>
+# oz-install /path/to/centos63.tdl
+</pre>
+
+Running  this command will download and prepare the installation media, then run an automated install in a KVM  guest.   Assuming  the  install succeeds,  the  minimal operating system will be installed on a file in /var/lib/libvirt/images/centos63_x86_64.dsk (by default, the output location can be overridden in the configuration file).
+
+==== EXAMPLE 3 - Guest with additional packages ====
 Assume  we  want  to install a Fedora 14 x86_64 operating system from a Fedora 14 DVD ISO located at http://example.org/fedora-14-x86_64.iso
 
 Additionally assume we want to install the postgresql-server package on the operating system.  To do this install, we first need to build a TDL XML file and then feed that to oz-install.  The TDL file would look like:
@@ -77,7 +103,7 @@ Assuming  the initial install succeeds, Oz will then boot the operating system a
 
 Assuming this final step succeeds, the operating system with the  additional   packages   will  be  installed  on  a  file  in  /var/lib/libvirt/images/fedora14_postgres.dsk (by default, the output location  can be overridden in the configuration file).
 
-==== EXAMPLE 3 - Generate a package manifest (ICICLE) after installation ====
+==== EXAMPLE 4 - Generate a package manifest (ICICLE) after installation ====
 Assume we want to install a RHEL-5 x86_64 operating system from a RHEL-5 DVD ISO located at http://example.org/rhel-5-x86_64.iso
 
 Additionally assume we want to get a package manifest out of the operating system after the install is done.  To do this install, we first need to build a TDL XML file and then feed that to oz-install. The TDL file would look like:
@@ -107,7 +133,7 @@ Assuming  the initial install succeeds, Oz will then boot the operating system a
 
 Assuming this step succeeds, the minimal operating system will be installed in a file in /var/lib/libvirt/images/rhel5_x86_64.dsk  (by default, the output location can be  overridden  in  the  configuration file).
 
-==== EXAMPLE 4 - Install a package from an alternate repository ====
+==== EXAMPLE 5 - Install a package from an alternate repository ====
 Assume we want to install a RHEL-6 x86_64 operating system from a RHEL-6 DVD ISO located at http://example.org/rhel-6-x86_64.iso
 
 Additionally assume that we want to install the ccache package from the EPEL-6  repositories  on  the operating system.  To do this install, we first need to build a TDL XML file and then feed that to oz-install.  The TDL file would look like:
