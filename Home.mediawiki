@@ -8,6 +8,11 @@ For each type of guest operating system, Oz supports up to three operations: ope
 ! Customize
 ! ICICLE
 |-
+|RHEL/CentOS/ScientificLinux/OEL 6.x
+|yes
+|yes
+|yes
+|-
 |RHEL/CentOS/ScientificLinux/OEL 5.x
 |yes
 |yes
@@ -18,22 +23,17 @@ For each type of guest operating system, Oz supports up to three operations: ope
 |yes
 |yes
 |-
-|OpenSUSE 11.x
+|OpenSUSE 10.3 - 11.x
 |yes
 |yes
 |yes
-|-
-|RHEL 6.x
-|yes
-|yes
-|yes
-|-
-|RHEL/CentOS 3.x
-|yes
-|no
-|no
 |-
 |RHEL/CentOS/ScientificLinux 4.x
+|yes
+|no
+|no
+|-
+|RHEL/CentOS 3.x
 |yes
 |no
 |no
@@ -48,7 +48,7 @@ For each type of guest operating system, Oz supports up to three operations: ope
 |no
 |no
 |-
-|Red Hat Linux 7 - 9
+|Red Hat Linux (RHL) 7 - 9
 |yes
 |no
 |no
@@ -68,7 +68,7 @@ For each type of guest operating system, Oz supports up to three operations: ope
 |no
 |no
 |-
-|Mandriva 2006.0, 2007.0, 2008.0
+|Mandriva 2005, 2006.0, 2007.0, 2008.0
 |yes
 |no
 |no
