@@ -18,12 +18,12 @@ For each type of guest operating system, Oz supports up to three operations: ope
 |yes
 |yes
 |-
-|Fedora 7 - 17
+|Fedora 7 - 18
 |yes
 |yes
 |yes
 |-
-|OpenSUSE 10.3 - 11.x
+|OpenSUSE 10.3 - 12.x
 |yes
 |yes
 |yes
@@ -58,7 +58,7 @@ For each type of guest operating system, Oz supports up to three operations: ope
 |no
 |no
 |-
-|Ubuntu 6.06 - 12.04
+|Ubuntu 6.06 - 12.10
 |yes
 |yes
 |yes
