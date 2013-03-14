@@ -1,1 +1,6 @@
-With the default
+==== Network Configuration ====
+With the default configuration, oz-install will attempt to find a suitable bridge to use to do the install.  It finds bridges by walking the list of running libvirt networks and looking for one that is a NATed network.  If it cannot find one, oz-install will throw an exception.
+
+If it does throw an exception, there are a few ways to fix it.  By far the easiest (and recommended way for new users) is to start the libvirt 'default' network:
+
+# virsh net-start default
