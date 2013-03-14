@@ -6,3 +6,11 @@ If it does throw an exception, there are a few ways to fix it.  By far the easie
 <pre>
 # virsh net-start default
 </pre>
+
+It is also possible that the default network failed to start because it conflicts with an already defined network in the guest.  If the above command fails, that may be what is happening.  In that case it is recommended to edit the default network configuration and choose a different subnet:
+
+<pre>
+# virsh net-edit default
+change all references to 192.168.122.x to a different subnet (e.g. 192.168.123.x)
+# virsh net-start default
+</pre>
