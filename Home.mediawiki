@@ -93,6 +93,8 @@ Additional information:
 
 [[Oz Examples]]
 
+[[Oz Network Configuration]]
+
 [[oz-install]]
 
 [[oz-customize]]
@@ -100,5 +102,3 @@ Additional information:
 [[oz-generate-icicle]]
 
 [[oz-cleanup-cache]]
-
-[[Oz Network Configuration]]
