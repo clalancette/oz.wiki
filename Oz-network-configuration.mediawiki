@@ -3,4 +3,6 @@ With the default configuration, oz-install will attempt to find a suitable bridg
 
 If it does throw an exception, there are a few ways to fix it.  By far the easiest (and recommended way for new users) is to start the libvirt 'default' network:
 
+<pre>
 # virsh net-start default
+</pre>
