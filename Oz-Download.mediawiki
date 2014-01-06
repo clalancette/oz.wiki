@@ -5,6 +5,9 @@ Several Linux distributions have Oz pre-packaged.  This is the easiest way to ge
 == Source Code Repository ==
 git://github.com/clalancette/oz.git
 == Tarballs ==
+
+[https://github.com/clalancette/oz/archive/v0.12.0.tar.gz Release 0.12.0]
+
 ; [http://repos.fedorapeople.org/repos/aeolus/oz/0.12.0/tarball/oz-0.12.0.tar.gz Release 0.12.0]
 ; [http://repos.fedorapeople.org/repos/aeolus/oz/0.11.0/tarball/oz-0.11.0.tar.gz Release 0.11.0]
 ; [http://repos.fedorapeople.org/repos/aeolus/oz/0.10.0/tarball/oz-0.10.0.tar.gz Release 0.10.0]
