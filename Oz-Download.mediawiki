@@ -1,7 +1,7 @@
 There are a few ways to get Oz.
 
-# '''Distribution'''
-; Several Linux distributions have Oz pre-packages.  This is the easiest way to get started with Oz.
+=== Distribution ===
+; Several Linux distributions have Oz pre-packaged.  This is the easiest way to get started with Oz.
 # '''Source Code Repository'''
 ; git://github.com/clalancette/oz.git
 # '''Tarballs'''
