@@ -5,18 +5,15 @@ Several Linux distributions have Oz pre-packaged.  This is the easiest way to ge
 == Source Code Repository ==
 git://github.com/clalancette/oz.git
 == Tarballs ==
-
 [https://github.com/clalancette/oz/archive/v0.12.0.tar.gz Release 0.12.0]
-
-; [http://repos.fedorapeople.org/repos/aeolus/oz/0.12.0/tarball/oz-0.12.0.tar.gz Release 0.12.0]
-; [http://repos.fedorapeople.org/repos/aeolus/oz/0.11.0/tarball/oz-0.11.0.tar.gz Release 0.11.0]
-; [http://repos.fedorapeople.org/repos/aeolus/oz/0.10.0/tarball/oz-0.10.0.tar.gz Release 0.10.0]
-; [http://repos.fedorapeople.org/repos/aeolus/oz/0.9.0/tarball/oz-0.9.0.tar.gz Release 0.9.0]
-; [http://repos.fedorapeople.org/repos/aeolus/oz/0.8.0/tarball/oz-0.8.0.tar.gz Release 0.8.0]
-; [http://repos.fedorapeople.org/repos/aeolus/oz/0.7.0/tarball/oz-0.7.0.tar.gz Release 0.7.0]
-; [http://repos.fedorapeople.org/repos/aeolus/oz/0.6.0/tarball/oz-0.6.0.tar.gz Release 0.6.0]
-; [http://repos.fedorapeople.org/repos/aeolus/oz/0.5.0/tarball/oz-0.5.0.tar.gz Release 0.5.0]
-; [http://repos.fedorapeople.org/repos/aeolus/oz/0.4.0/tarball/oz-0.4.0.tar.gz Release 0.4.0]
-; [http://repos.fedorapeople.org/repos/aeolus/oz/0.3.0/tarball/oz-0.3.0.tar.gz Release 0.3.0]
-; [http://repos.fedorapeople.org/repos/aeolus/oz/0.2.0/tarball/oz-0.2.0.tar.gz Release 0.2.0]
-; [http://repos.fedorapeople.org/repos/aeolus/oz/0.1.0/tarball/oz-0.1.0.tar.gz Release 0.1.0]
+[https://github.com/clalancette/oz/archive/v0.11.0.tar.gz Release 0.11.0]
+[https://github.com/clalancette/oz/archive/v0.10.0.tar.gz Release 0.10.0]
+[https://github.com/clalancette/oz/archive/v0.9.0.tar.gz Release 0.9.0]
+[https://github.com/clalancette/oz/archive/v0.8.0.tar.gz Release 0.8.0]
+[https://github.com/clalancette/oz/archive/v0.7.0.tar.gz Release 0.7.0]
+[https://github.com/clalancette/oz/archive/v0.6.0.tar.gz Release 0.6.0]
+[https://github.com/clalancette/oz/archive/v0.5.0.tar.gz Release 0.5.0]
+[https://github.com/clalancette/oz/archive/v0.4.0.tar.gz Release 0.4.0]
+[https://github.com/clalancette/oz/archive/v0.3.0.tar.gz Release 0.3.0]
+[https://github.com/clalancette/oz/archive/v0.2.0.tar.gz Release 0.2.0]
+[https://github.com/clalancette/oz/archive/v0.1.0.tar.gz Release 0.1.0]
