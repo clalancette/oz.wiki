@@ -8,13 +8,23 @@ git://github.com/clalancette/oz.git
 [https://github.com/clalancette/oz/archive/v0.12.0.tar.gz Release 0.12.0]
 
 [https://github.com/clalancette/oz/archive/v0.11.0.tar.gz Release 0.11.0]
+
 [https://github.com/clalancette/oz/archive/v0.10.0.tar.gz Release 0.10.0]
+
 [https://github.com/clalancette/oz/archive/v0.9.0.tar.gz Release 0.9.0]
+
 [https://github.com/clalancette/oz/archive/v0.8.0.tar.gz Release 0.8.0]
+
 [https://github.com/clalancette/oz/archive/v0.7.0.tar.gz Release 0.7.0]
+
 [https://github.com/clalancette/oz/archive/v0.6.0.tar.gz Release 0.6.0]
+
 [https://github.com/clalancette/oz/archive/v0.5.0.tar.gz Release 0.5.0]
+
 [https://github.com/clalancette/oz/archive/v0.4.0.tar.gz Release 0.4.0]
+
 [https://github.com/clalancette/oz/archive/v0.3.0.tar.gz Release 0.3.0]
+
 [https://github.com/clalancette/oz/archive/v0.2.0.tar.gz Release 0.2.0]
+
 [https://github.com/clalancette/oz/archive/v0.1.0.tar.gz Release 0.1.0]
