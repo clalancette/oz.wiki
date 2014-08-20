@@ -230,6 +230,7 @@ Read the full specification for TDL
 <tr><td>files</td><td>Container for `file` elements template</td><td></td><td></td><td>file</td><td></td></tr>
 <tr><td>install</td><td>The installation media. Requires a `type`.</td><td>type=“url&\#124;iso”</td><td>os</td><td>url, iso</td><td>Yes</td></tr>
 <tr><td>iso</td><td>Location of installation media ISO file.</td><td></td><td>install</td><td></td><td>Yes, either `url` or `iso`</td></tr>
+<tr><td>kernelparam</td><td>Kernel parameters to change how the installation boots.</td><td></td><td>os</td><td></td><td></td>
 <tr><td>key</td><td>The serial key for Windows installation</td><td></td><td>os</td><td></td><td>Yes, if a Windows-based machine</td></tr>
 <tr><td>md5sum</td><td>The MD5 checksum to verify an ISO</td><td></td><td>install</td><td></td><td></td></tr>
 <tr><td>name (os)</td><td>Defines the operating system name. Examples of choices include Fedora, RHEL6, RHEL5, Windows.</td><td></td><td>os</td><td></td><td>Yes</td></tr>
