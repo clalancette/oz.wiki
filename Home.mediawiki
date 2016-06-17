@@ -23,7 +23,7 @@ For each type of guest operating system, Oz supports up to three operations: ope
 |yes
 |yes
 |-
-|Fedora 7 - 22
+|Fedora 7 - 23
 |yes
 |yes
 |yes
@@ -45,8 +45,8 @@ For each type of guest operating system, Oz supports up to three operations: ope
 |-
 |Debian 5, 6, 7, 8
 |yes
-|no
-|no
+|yes
+|yes
 |-
 |Fedora Core 1 - 6
 |yes
@@ -63,7 +63,7 @@ For each type of guest operating system, Oz supports up to three operations: ope
 |no
 |no
 |-
-|Ubuntu 6.06 - 15.04
+|Ubuntu 6.06 - 16.04
 |yes
 |yes
 |yes
@@ -78,10 +78,10 @@ For each type of guest operating system, Oz supports up to three operations: ope
 |no
 |no
 |-
-|Mageia 4
+|Mageia 2, 3, 4, 4.1, 5
 |yes
 |no
-|no
+|yes
 |-
 |FreeBSD 10
 |yes
