@@ -211,7 +211,7 @@ Element Reference Table
 -----------------------
 
 Read the full specification for TDL
-[here](http://aeolusproject.github.com/imagefactory/tdl/) .
+[here](http://imgfac.org/documentation/tdl/TDL.html) .
 
 <table>
 <thead>
