@@ -327,7 +327,7 @@ ISO.
 References
 ----------
 
--   [http://aeolusproject.github.com/imagefactory/tdl](http://aeolusproject.github.com/imagefactory/tdl)/
--   [https://www.aeolusproject.org/redmine/projects/image-factory/wiki/Documentation](https://www.aeolusproject.org/redmine/projects/image-factory/wiki/Documentation)
+-   [http://imgfac.org/documentation/tdl](http://imgfac.org/documentation/tdl)/
+-   [http://imgfac.org/documentation/](http://imgfac.org/documentation/)
 -   [https://github.com/aeolusproject/oz/blob/master/docs/tdl.rng](https://github.com/aeolusproject/oz/blob/master/docs/tdl.rng)
 
