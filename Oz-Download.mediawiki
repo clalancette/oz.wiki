@@ -5,6 +5,10 @@ Several Linux distributions have Oz pre-packaged.  This is the easiest way to ge
 == Source Code Repository ==
 git://github.com/clalancette/oz.git
 == Tarballs ==
+[https://github.com/clalancette/oz/archive/v0.16.0.tar.gz Release 0.16.0]
+
+[https://github.com/clalancette/oz/archive/v0.15.0.tar.gz Release 0.15.0]
+
 [https://github.com/clalancette/oz/archive/v0.14.0.tar.gz Release 0.14.0]
 
 [https://github.com/clalancette/oz/archive/v0.13.0.tar.gz Release 0.13.0]
