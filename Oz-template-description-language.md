@@ -188,7 +188,7 @@ A TDL file defines the file as data within the file element. In the
 example above, the `/etc/hosts` file contains a list of customised IP
 hostnames.
 
-### commands
+### commands/precommands
 
     <template version="1.0">
       ...
@@ -203,6 +203,9 @@ hostnames.
 The `commands` element contains a set of `command` elements. Each
 `command` element runs a command post-installation of an image. The
 `name` attribute acts as an identifier for the command.
+
+Or you can use the `precommands` element instead of `commands`, if you
+want to run your command before install package.
 
 In the example above, the command appends the `/etc/host` with an
 additional IP hostname.
@@ -241,6 +244,7 @@ Read the full specification for TDL
 <tr><td>persisted</td><td>A Boolean value indicating whether to store the repository information on the image. The default is `true`.</td><td></td><td>repository</td><td></td><td></td></tr>
 <tr><td>repositories</td><td>Container for `repository` elements.</td><td></td><td>template</td><td>repository (repositories)</td></td><td></td></tr>
 <tr><td>repository (package)</td><td>Defines a target repository that contains a specific package.</td><td></td><td>package</td><td></td><td></td></tr>
+<tr><td>precommands</td><td>Container for `command` elements</td><td></td><td>template</td><td>command</td><td></td></tr>
 <tr><td>repository (repositories)</td><td>Defines a repository that contains additional packages for installation.</td><td>name=“repo-name”</td><td>repositories</td><td>url, signed, persisted, sslverify, cacert, clientcert, clientkey</td><td></td></tr>
 <tr><td>rootpw</td><td>The root password for the image.</td><td></td><td>os</td><td><td>Yes</td></tr>
 <tr><td>sha1sum</td><td>The SHA1 checksum to verify an ISO</td><td></td><td>install</td><td></td><td></td></tr>
