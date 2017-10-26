@@ -32,7 +32,7 @@ architecture:
         </install>
         <rootpw>p@55w0rd!</rootpw>
       </os>
-    <template>
+    </template>
 
 The elements specified in this template are required for all TDL files.
 
