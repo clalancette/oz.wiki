@@ -88,7 +88,7 @@ For each type of guest operating system, Oz supports up to three operations: ope
 |no
 |no
 |-
-|Windows 2000, XP, 2003, 7, 2008, 8, 10, 2016
+|Windows 2000, XP, 2003, 7, 2008, 2012, 8, 8.1, 10, 2016
 |yes
 |no
 |no
