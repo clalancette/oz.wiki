@@ -63,7 +63,7 @@ For each type of guest operating system, Oz supports up to three operations: ope
 |no
 |no
 |-
-|Ubuntu 6.06 - 17.04
+|Ubuntu 6.06 - 17.10
 |yes
 |yes
 |yes
